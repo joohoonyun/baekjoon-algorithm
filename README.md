@@ -190,6 +190,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0011-container-with-most-water](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0392-is-subsequence) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/juhoon212/baekjoon-algorithm/tree/master/1798-max-number-of-k-sum-pairs) |
@@ -201,6 +202,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | [0014-longest-common-prefix](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0392-is-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/juhoon212/baekjoon-algorithm/tree/master/1143-longest-common-subsequence) |
