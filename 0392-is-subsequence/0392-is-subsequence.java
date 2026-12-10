@@ -1,19 +1,21 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
-        int start = 0;
+        var bigOne = s.length() > t.length() ? s : t;
+        
+        // 두개의 문자열을 비교한다
+        // 하나의 포인터는 왼쪽 끝, 하나는 오른쪽 끝
+        // 만약 첫번째 글자가 2번째 문자열에 들어있다면(s or e) 포인터를 오른쪽 또는 왼쪽으로 하나옮기고
+        // 없다면 pass
+        var sp = 0;
+        var ep = 0;
 
-        if (s.equals("")) {
-            return true;
+        while (sp < s.length() && ep < t.length()) {
+            if (s.charAt(sp) == t.charAt(ep)) {
+                sp++;
+            }
+            ep++;
         }
 
-        for (int i=0; i<t.length(); ++i) {
-            if (s.charAt(start) == t.charAt(i)) {
-               start++;
-            } 
-
-            if (start == s.length()) break;
-        }
-
-        return start == s.length();
+        return sp == s.length();
     }
 }
