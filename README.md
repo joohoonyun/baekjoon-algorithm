@@ -66,6 +66,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0063-unique-paths-ii) |
@@ -201,6 +202,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 | ------- |
 | [0014-longest-common-prefix](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0257-binary-tree-paths) |
@@ -288,6 +290,7 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0077-combinations) |
 | [0216-combination-sum-iii](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0216-combination-sum-iii) |
@@ -329,4 +332,8 @@ This is a auto push repository for Baekjoon Online Judge created with [BaekjoonH
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0743-network-delay-time) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/juhoon212/baekjoon-algorithm/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
