@@ -1,24 +1,34 @@
 class Solution {
     List<String> packages = new ArrayList<>();
-
+    StringBuilder sb = new StringBuilder();
     public List<String> generateParenthesis(int n) {
-        process(n, 0, 0, "");
+        // backtracking
+        process(0, 0, n);
         return packages;
     }
 
-    public void process(int n, int open, int closed, String cur) {
+    public void process(int open, int closed, int n) {
         // termination
         if (open == n && closed == n) {
-            packages.add(cur);
+            packages.add(sb.toString());
             return;
         }
-        // recursion
+        // backtracking(recursive)
+        // deleteCharAt(int index)
+        
+        // open은 어떤 경우에 추가를 할 수 있을까?
+        // n에 도달할때까지(open < n)
         if (open < n) {
-            process(n, open+1, closed, cur + "(");
+            sb.append("(");
+            process(open+1, closed, n);
+            sb.deleteCharAt(sb.toString().length()-1);
         }
 
-        if (open > closed) {
-            process(n, open, closed+1, cur + ")");
+        // closed는 어떤 경우에 추가를 해야할까?
+        if (closed < open) {
+            sb.append(")");
+            process(open, closed+1, n);
+            sb.deleteCharAt(sb.toString().length()-1);
         }
     }
 }
